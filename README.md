@@ -27,4 +27,4 @@ O(1) (in-place sorting)
 
 ## How to Run
 ```bash
-python heap_sort.py
+python heap.py
